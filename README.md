@@ -1,10 +1,1 @@
-Today after scanning 8 problems I got the solution to this one. The problem was about printing the relavant words on some specific condition using the if elif and else looks simple but the syntax make it harder for me 'IDENTATION ERROR' make me demotivated every time but I stick to solve it completely. So atlast the syntax got cleared my logic got grinded in the Leetcode compiler and all 8 use cases were clear with the best one response time(it makes me feel : -) ).
-What I have learn: The elif condition and the importance of identation and type of the variable means alot(you have to think multiple times before using the variable (rule: first check the type where you are using it(dont make the variable type alter) and then implement it in your code)). 
-I have learn some other things but in different problems as I told you earlier I have scan 8 problems today before choosing this one so the hard part was not that I did not sort out the pattern in those(even i solve that problem with loops and other conditions and got few test cases passed) but the hard part was I got indulge in the discussion(comments) inside the leetcode problem where the other coders were talking that this prob is difficult and can be solve using the techniques that I have read a year ago on w3 schools and it take time to revise them so I just swap to other problem and this loops iterate over 8 problem and finally this one. So this cost me 4 hrs to solve this just little problem. So i decide further on not to indulge in the discussion session and keep laser focus on the problem and pattern recognizing.
-
-So the rule 1 I got from the leetcode(experience) :
-Rule 1: NEVER OPEN THE DISCUSSION SESSION IN LEETCODE UNTIL YOUR PROBLEM GET RESOLVED.
-
-TECHNIQUE I USED TODAY: Read the problem description ----> Understand the Logic --> Code the logic ------> Failed (multiple times) ---> DIDNT GIVE UP ---->LEARN THE SYNTAX---->AGAIN CODE -----> IT GOT ACCEPTED !!!!!
-
-lets see how much rules got updated in my rule-book for LC in upcoming time!!   
+I will add here everyday leetcode problem woth solution with the  technique I used to resolve that problem!!
